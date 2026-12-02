@@ -59,7 +59,39 @@ export const projects: Project[] = [
       technologies: ["CircuitPython", "KB2040", "Stepper Motor", "L298N", "OLED", "Laser Cutting"],
       categories: ["Electronics", "Game Development", "Manufacturing"]
     },
+    featured: true,
     discipline: "Mechanical Engineering"
+  },
+  {
+    title: "OWUI Agent - OpenUI Plugin",
+    date: "October 2026 - Present | TypeScript, VS Code API, Open WebUI",
+    sortDate: "2026-10",
+    size: "xl",
+    description: `A coding agent for VS Code that talks only to your own Open WebUI server, so the code
+    and the models stay on infrastructure you control. It plans, reads and edits files, runs commands and
+    tests, and fixes its own mistakes, while asking before anything risky. Four permission modes range from
+    read-only planning to auto-accepting edits with a review of every changed file at the end, and every
+    change can be shown as a diff to apply or deny. All network traffic passes through one module that
+    refuses any other host, and the API key is kept in the operating system's keychain. It also supports
+    project memory and skills, automatic context compaction, an opt-in local browser for testing dev
+    servers, and private web search through SearXNG. The extension is published on Open VSX and the
+    VS Code Marketplace, and CI runs the tests on Windows, macOS and Linux.`,
+    imageUrl: "/images/OWUI Agent/plan.png",
+    images: [
+      "/images/OWUI Agent/approve.png",
+      "/images/OWUI Agent/summary.png"
+    ],
+    links: [
+      { label: "Open VSX", url: "https://open-vsx.org/extension/iliketocode2/owui-agent", isGithub: false },
+      { label: "VS Code Marketplace", url: "https://marketplace.visualstudio.com/items?itemName=iliketocode2.owui-agent", isGithub: false },
+      { label: "GitHub", url: "https://github.com/iliketocode2/OpenUI-Plugin", isGithub: true }
+    ],
+    tags: {
+      technologies: ["TypeScript", "JavaScript", "VS Code API", "Open WebUI", "Ollama"],
+      categories: ["Software"]
+    },
+    featured: true,
+    discipline: "Computer Science"
   },
   {
     title: "Rogers Cup - Virtual Ping-Pong",
@@ -351,7 +383,6 @@ export const projects: Project[] = [
           categories: ["Manufacturing", "CAD/Design"]
         },
         discipline: "Mechanical Engineering",
-        featured: true,
         pdfUrl: "/pdfs/ME10 Final Project Report - Google Docs.pdf",
         slug: "step-stool"
       },
@@ -462,8 +493,7 @@ export const projects: Project[] = [
         tags: {
           technologies: ["MicroPython", "Python", "JavaScript", "Websockets", "WebRTC", "Pyscript.com"],
           categories: ["Research", "Robotics", "Software"]
-        },
-        featured: true
+        }
     },
     {
         title: "Websocket Communication with ESP32s",
